@@ -5,9 +5,9 @@ __TOC__
 = 1.1 - Initial Setup =
 
 <div>
-Time estimated: 30 minutes, Time taken: 60 minutes<br>
-Date Started: 2020-01-17<br>
-Date Completed: 2020-01-17
+Time estimated: 45 minutes, Time taken: 90 minutes<br>
+Date Started: 2020-01-16<br>
+Date Completed: 2020-01-17 (I fell asleep)
 </div>
 
 
@@ -17,10 +17,15 @@ To set up the course wiki and install Docker.
 == Progress ==
 * Submitted issue, joined repo to which I was invited.
 * Created wiki home page and linked on home page of repo, created [[journal entry template | https://github.com/bcb420-2020/student_ratkovdi/wiki/Template]], created journal entry 1.1.
+* Docker is not supported on Windows Home. Settled on downloading Docker Toolbox instead.
+* [[Speccy | https://www.ccleaner.com/speccy]] revealed that virtualization was enabled and installation could proceed.
+* Downloaded Docker Toolbox, performed default installation, and ran setup via Docker Quickstart Terminal.
+* [[Docker Hello-World executed successfully. | https://i.imgur.com/vBM1X6g.png]]
+* Copied Dockerfile to a .txt file, saved it, and used it to create a new container and image.
 
 
 == Conclusion and outlook ==
-
+Everything proceeded smoothly. I'm a bit cautious about how difficult it will be to learn to use Docker fluently.
 
 == Notes and References ==
 
