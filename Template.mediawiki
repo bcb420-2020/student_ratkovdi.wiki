@@ -1,0 +1,27 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Title =
+
+<div>
+Time estimated: -- minutes, Time taken: -- minutes<br>
+Date Started: 2020-01-01<br>
+Date Completed: 2020-01-01
+</div>
+
+
+; Objective : 
+INSERT
+
+== Progress ==
+
+== Conclusion and outlook ==
+
+= Notes and References =
+
+<references/>
+
+{{Vspace}}
+
+This template was adapted from the MediaWiki source code found at https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template.
