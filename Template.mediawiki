@@ -18,7 +18,7 @@ INSERT
 
 == Conclusion and outlook ==
 
-= Notes and References =
+== Notes and References ==
 
 <references/>
 
