@@ -1,0 +1,27 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= 1.1 - Initial Setup =
+
+<div>
+Time estimated: 30 minutes, Time taken: 60 minutes<br>
+Date Started: 2020-01-17<br>
+Date Completed: 2020-01-17
+</div>
+
+
+; Objective : 
+To set up the course wiki and install Docker.
+
+== Progress ==
+* Submitted issue, joined repo to which I was invited.
+* Created wiki home page and linked on home page of repo, created [[journal entry template | https://github.com/bcb420-2020/student_ratkovdi/wiki/Template]], created journal entry 1.1.
+
+
+== Conclusion and outlook ==
+
+
+== Notes and References ==
+
+<references/>
