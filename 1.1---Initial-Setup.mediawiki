@@ -21,11 +21,11 @@ To set up the course wiki and install Docker.
 * [[Speccy | https://www.ccleaner.com/speccy]] revealed that virtualization was enabled and installation could proceed.
 * Downloaded Docker Toolbox, performed default installation, and ran setup via Docker Quickstart Terminal.
 * [[Docker Hello-World executed successfully. | https://i.imgur.com/vBM1X6g.png]]
-* Copied Dockerfile to a .txt file, saved it, and used it to create a new container and image.
+* Copied Dockerfile to a .txt file, saved it, and [[used it to create a new container and image. | https://i.imgur.com/N2jYQUp.png]] While the build was successful, some warning messages appeared - will check in during next class about these. [[Initially returned an error | https://i.imgur.com/s6gXx6h.png]] as I had not downloaded index.Rmd.
 
 
 == Conclusion and outlook ==
-Everything proceeded smoothly. I'm a bit cautious about how difficult it will be to learn to use Docker fluently.
+Everything proceeded smoothly, more or less. I'm a bit cautious about how difficult it will be to learn to use Docker fluently.
 
 == Notes and References ==
 
