@@ -1,4 +1,4 @@
-# Dimitrije Ratkov's Course Wiki
+= Dimitrije Ratkov's Course Wiki =
 
 {{Vspace}}
 
