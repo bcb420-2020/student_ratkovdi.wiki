@@ -24,4 +24,6 @@ INSERT
 
 {{Vspace}}
 
+----
+
 This template was adapted from the MediaWiki source code found at https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template.
