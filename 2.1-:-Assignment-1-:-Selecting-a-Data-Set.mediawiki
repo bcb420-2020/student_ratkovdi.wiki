@@ -1,5 +1,3 @@
-= Title =
-
 <div>
 Time estimated: 60 minutes, Time taken: 40 minutes<br>
 Date Started: 2020-02-02<br>
