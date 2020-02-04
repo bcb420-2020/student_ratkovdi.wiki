@@ -1,0 +1,28 @@
+<div>
+Time estimated: 90 minutes, Time taken: -- minutes<br>
+Date Started: 2020-02-04<br>
+Date Completed: 2020-02-04
+</div>
+
+; Objective : 
+To interpret the data set and the manner in which it was processed; and to explain initial interest in the data set. 
+
+== Progress ==
+
+==== What are the control and test conditions of the dataset? ====
+
+The experiment was done in the HH514-16 cell line, which are lymphocytes from a case of EBV-induced Burkitt's lymphoma. The control conditions are untreated cells of this cell line. The test condition is an application of the lytic signal sodium butyrate (NaB), which induces cells latently infected with EBV to undergo lytic reactivation. The treatment conditions were applied for three different durations - 3h, 24h and 48h - across two replicates each.
+
+==== Why is the dataset of interest to you? ====
+
+The dataset is of interest because this system is familiar to me, and because it's addressing a question I've explored in the past, helping us achieve a comprehensive understanding. Furthermore, there's a practical application for this information. Epstein-Barr is a very common infection - by most estimates over 90% of adults worldwide are infected - that wreaks havoc on immunosuppressed patients. 
+
+Notably, organ transplant recipients are prone to transplant failure and secondary infections if they are given an organ from a donor who has latent EBV - these patients are put on immunosuppressive therapies to protect the transplant from immune attack, which means that reactivated virus has an easier time spreading, which in turn reactivates the immunity and causes further damage to host and transplant tissues. Understanding the lytic reactivation process is the first step in creating treatments to suppress viral spread and pathogenesis in these patients. In healthy patients, EBV transforms B cells, causing lymphoma; the latent phase is responsible for this, but lytic reactivation allows for the latently-infected population to expand, increasing the chances of that event. Lytic reactivation is also necessary for the spread of the virus between hosts.
+
+In patients, as in the lab, not every cell is infected simultaneously. Rather, a subpopulation of cells is susceptible to reactivation at any given time. The BZLF1 viral gene, and its ZEBRA protein product, are well-known to mediate reactivation; but a host of cellular proteins have been identified as interactors with this protein. In fact, reactivation is impossible without the presence of certain pro-lytic genes, which must be actively expressed in the cell for this to happen. This suggests a pro-lytic state exists, which facilitates the function of viral proteins and allows for the program of viral replication to restart. This state has not been characterized in great detail, nor is its temporal evolution apparent yet. This study aims to resolve those problems from a bioinformatics perspective.
+
+== Conclusion and outlook ==
+
+== Notes and References ==
+
+<references/>
