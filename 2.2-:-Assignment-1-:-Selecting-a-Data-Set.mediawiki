@@ -13,6 +13,16 @@ An R Notebook was initialized, and the Bioconductor packages BiocManager, GEOque
 
 At this point I took a break to thoroughly read the paper. I also started writing up the data interpretation section, as the first few points could be answered right after reading the paper.
 
+---
+
+The paper having been read, I endeavored to formally download and process the data.
+
+Initially, due to the phrasing used by GEOquery documentation, it appeared that the data could be obtained directly from the GEO entry. Once it became clear this wasn't the case, I employed the technique given in the in-class example, and there was no issue handling the data automatically. The optional arguments in getGEOSuppFiles were used to employ the downloading functionality only if the data was not already present in a subdirectory.
+
+At this point prospects seemed good. However there was still the bulk of the work left to be done. It was additionally not clear how the viral read data would be handled.
+
+IN PROGRESS
+
 == Conclusion and outlook ==
 
 == Notes and References ==
