@@ -1,0 +1,32 @@
+= Title =
+
+<div>
+Time estimated: 60 minutes, Time taken: 40 minutes<br>
+Date Started: 2020-02-02<br>
+Date Completed: 2020-02-02
+</div>
+
+; Objective : 
+To select an article and dataset to use for the remainder of the course, but specifically to process during assignment 1.
+
+== Progress ==
+
+A promising dataset was found very quickly <ref>Frey, T. R., Brathwaite, J., Li, X., Burgula, S., Akinyemi, I. A., Agarwal, S., … Bhaduri-McIntosh, S. (2020). Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus. Journal of Virology. https://doi.org/10.1128/JVI.01966-19
+</ref>, from a study investigating downstream cellular effectors of the lytic reactivation process of Epstein Barr virus (EBV). As I have a strong focus on virology, and I wanted to apply that background here, finding an appropriate dataset was as easy as searching for a topic I was already aware of. I had already worked with EBV during my second-year research. The latent-lytic reactivation pathway, dealing with how this latent virus starts an active infection anew (renewing the viral replication process) when conditions are right, is a big topic in EBV research, and bioinformatics approaches are well-suited to address it. My previous contact with that topic had relied on co-immunoprecipitation, an aging technology which has already yielded most of what it can offer in this context.
+
+The coverage of the dataset was good, spanning all chromosomes, and also considering viral genes. Specifics of coverage will be addressed when the data has been analyzed more thoroughly. The research is new, and the dataset was updated as recently as Jan 15th. Two replicates of the controls and experimental samples were used, which are not as many replicates as would be ideal, but should suffice.
+
+The dataset was claimed on the student wiki, and the next task of the assignment was addressed.
+
+== Conclusion and outlook ==
+
+I also considered another article I really enjoyed <ref>Donohue, R. C., Pfaller, C. K., & Cattaneo, R. (2019). Cyclical adaptation of measles virus quasispecies to epithelial and lymphocytic cells: To V, or not to V. PLoS Pathogens. https://doi.org/10.1371/journal.ppat.1007605
+</ref>, about measles adaptation to different cell types, but they were examining RNAseq information from purified viral capsids cultured in these different cells. For several reasons - greater ease of inference, greater genomic variability, a late decision meaning it would be difficult to verify suitability on time, plus a nonstandard system - I chose not to use that dataset.
+
+This journal entry is being written retrospectively. While there is nothing much to mess up in the data selection step, this is still an obvious issue. Regardless, the rest of the entries will be written concurrently with my progress.
+
+I like to do things last-minute. Yes, that's a bad habit. I will attempt to correct this with regards to the remaining assignments and journal entries.
+
+== Notes and References ==
+
+<references/>
