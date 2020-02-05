@@ -17,9 +17,15 @@ At this point I took a break to thoroughly read the paper. I also started writin
 
 The paper having been read, I endeavored to formally download and process the data.
 
-Initially, due to the phrasing used by GEOquery documentation, it appeared that the data could be obtained directly from the GEO entry. Once it became clear this wasn't the case, I employed the technique given in the in-class example, and there was no issue handling the data automatically. The optional arguments in getGEOSuppFiles were used to employ the downloading functionality only if the data was not already present in a subdirectory.
+Initially, due to the phrasing used by GEOquery documentation, it appeared that the data could be obtained directly from the GEO entry. Once it became clear this wasn't the case, I employed the technique given in the in-class example, and there was no issue handling the data automatically. The existence of a saved data frame for each sample was checked, using file.exists(), to prevent downloading of already-loaded data.
 
 At this point prospects seemed good. However there was still the bulk of the work left to be done. It was additionally not clear how the viral read data would be handled.
+
+---
+
+A data frame was created from raw expression data. Low-impact genes were filtered out according to the edgeR cpm-dependent protocol. Because it was decided to not retain the old gene names in the table to begin with, duplicate analysis was not performed preceding filtering. After filtering, a duplicate analysis showed that no duplicates were present whatsoever.
+
+At this point the biomaRt translation from ensembl IDs to symbols was attempted. biomaRt was slow and time was lost. The biomaRt output was saved for further use until the final notebook was being sent out. HNGC gene symbols were added after duplicate analysis. Where it was not possible to assign a HNGC symbol, the old gene name found in the original data was used. 
 
 IN PROGRESS
 
