@@ -1,7 +1,7 @@
 <div>
-Time estimated: 60 minutes, Time taken: -- minutes<br>
+Time estimated: 60 minutes, Time taken: too many minutes<br>
 Date Started: 2020-02-04<br>
-Date Completed: 2020-02-04
+Date Completed: 2020-02-05
 </div>
 
 ; Objective : 
@@ -29,10 +29,15 @@ Normalization was performed using the TMM method, as the data was in the form of
 
 ---
 
-At this point the biomaRt translation from ensembl IDs to symbols was attempted. biomaRt was slow and time was lost. The biomaRt output was saved for further use until the final notebook was being sent out. HNGC gene symbols were added after duplicate analysis. Where it was not possible to assign a HNGC symbol, the old gene name found in the original data was used. 
+At this point the biomaRt translation from ensembl IDs to symbols was attempted (I shuffled this part around quite a bit - initially it was done right after the data frame construction!). biomaRt was slow and much time was lost. The biomaRt output was saved for further use until the final notebook was being sent out. HNGC gene symbols were added after duplicate analysis. Where it was not possible to assign a HNGC symbol, the old mapping was reconstructed, with the refined and normalized data.
 
+Gaps in the data here most likely represented unavoidable vacancies in the accession data found online - this data is quite new, from a recent study, and it is highly unlikely that these gaps are because of any recent obsolescence. A very large amount of data could not be matched to the new symbols, possibly because the version number was included in the lookup. 
 
 == Conclusion and outlook ==
+
+Needless to say, I underestimated how much there was to be done. In addition to that mistake, I have lost one contiguous hour continuously waiting for biomaRt to function properly, and the rest of the time spent waiting probably pushes that to over two hours combined (saving wouldn't have helped as I ran it multiple times on the data in different conditions, until I figured out every step that needed to precede it). Other than the symbol matching issue, I am confident in the quality of the data. I will attempt to resolve this once biomaRt is closer to functional.
+
+Also, this journal entry stretched well beyond its jurisdiction; but I could find no natural breakpoint to end it. The planned 2.3 journal entry will be added later as a stub.
 
 == Notes and References ==
 
