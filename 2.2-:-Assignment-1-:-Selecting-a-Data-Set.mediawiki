@@ -23,11 +23,14 @@ At this point prospects seemed good. However there was still the bulk of the wor
 
 ---
 
-A data frame was created from raw expression data. Low-impact genes were filtered out according to the edgeR cpm-dependent protocol. Because it was decided to not retain the old gene names in the table to begin with, duplicate analysis was not performed preceding filtering. After filtering, a duplicate analysis showed that no duplicates were present whatsoever.
+A data frame was created from raw expression data. Low-impact genes were filtered out according to the edgeR cpm-dependent protocol. Because it was decided to not retain the old gene names in the table to begin with, duplicate analysis was not performed preceding filtering. After filtering, a duplicate analysis showed that no duplicates were present whatsoever. Outliers were otherwise not removed from the analysis. 
+
+Normalization was performed using the TMM method, as the data was in the form of an RNAseq. Normalization didn't appear to change the data in any way. However, the numbers in the data frame are different before and after normalization, meaning they have merely maintained their proportional position, meaning that the data is simply high quality!
+
+---
 
 At this point the biomaRt translation from ensembl IDs to symbols was attempted. biomaRt was slow and time was lost. The biomaRt output was saved for further use until the final notebook was being sent out. HNGC gene symbols were added after duplicate analysis. Where it was not possible to assign a HNGC symbol, the old gene name found in the original data was used. 
 
-IN PROGRESS
 
 == Conclusion and outlook ==
 
