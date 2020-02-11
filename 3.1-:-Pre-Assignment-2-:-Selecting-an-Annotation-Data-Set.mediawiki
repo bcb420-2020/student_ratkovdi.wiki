@@ -1,0 +1,41 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 10 minutes, Time taken: 30 minutes<br>
+Date Started: 2020-02-11<br>
+Date Completed: 2020-02-11
+</div>
+
+
+; Objective : 
+To identify and describe an annotation data set, adding some type of information to a set of genes.
+
+== Progress ==
+
+The VISDB - the Viral Integration Site DataBase - was selected <ref>Deyou Tang, Bingrui Li, Tianyi Xu, Ruifeng Hu, Daqiang Tan, Xiaofeng Song, Peilin Jia, Zhongming Zhao, VISDB: a manually curated database of viral integration sites in the human genome, Nucleic Acids Research, Volume 48, Issue D1, 08 January 2020, Pages D633–D641, https://doi.org/10.1093/nar/gkz867</ref>. This annotation dataset describes integration sites of viral genomes in the human genome. It lists chromosomes, start and endpoints on chromosomes, the corresponding human genes, and associated disease conditions. If applicable, it also lists which portion of the viral genome was detected in this location
+
+This data was originally released online, first being released on their website over the course of 2019 <ref>https://bioinfo.uth.edu/VISDB/index.php/homepage?csrt=14969784344119195647</ref>. The publication was released as a preprint in October 2019, with official publication in *Nucleic Acids Research* in January of 2020.
+
+The original publication claims that the database will be kept up-to-date, but that doesn't seem to be the case in reality, as the site doesn't list any updates since June 2019.
+
+The dataset can be found on the following site: https://bioinfo.uth.edu/VISDB/index.php/homepage?csrt=14969784344119195647
+
+Curated subsets of the data can be downloaded from the following page on the site: https://bioinfo.uth.edu/VISDB/index.php/download?csrt=14969784344119195647
+
+The data can be downloaded in .xlsx format, and can be saved as other file formats from there; additionally some curated datasets can be downloaded directly in .csv format. The associated identifiers are the official gene symbols.
+
+== Conclusion and outlook ==
+
+Without having analyzed the quality of the data too thoroughly, I wouldn't want to use this dataset for my own research. It seems to be more on the "graduate thesis" end of things, as opposed to a tool for rigorous bioinformatics research. I suspect a great deal of effort would be necessary to identify a significant result from this data. However, that is my superficial assessment, and I am not well-informed on the topic of viral genome integration and related pathology.
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
+
+----
+
+This template was adapted from the MediaWiki source code found at https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template.
