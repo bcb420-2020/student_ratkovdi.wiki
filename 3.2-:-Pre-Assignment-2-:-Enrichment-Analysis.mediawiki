@@ -1,0 +1,49 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 30 minutes, Time taken: 30 minutes<br>
+Date Started: 2020-02-25<br>
+Date Completed: 2020-02-25
+</div>
+
+
+; Objective : 
+Perform a sample enrichment analysis using a provided list of genes and the online g:profiler tool.
+
+== Progress ==
+
+The gene list was pasted into the input window. In Advanced Options, "Significance threshold" was set to Benjamini-Hochberg FDR, with other parameters being left at default settings. In Data Sources, only the specified sources were selected, with other boxes being unchecked.
+
+==== What is the top term returned in each data source? ====
+
+The top term in GO:BP is "immune response", the top term in REAC is "Immune System", and the top term in WP is "TYROBP Causal Network". This suggests a role in immune signaling through the TYROBP transmembrane signaling protein.
+
+==== How many genes are in each of the above genesets returned? How many genes from our query are found in the above genesets? ==== 
+
+The "immune response" term in GO:BP contains 2286 genes, of which 280 are shared with the query. The "Immune System" term in REAC contains 2146 genes, of which 217 are shared with the query. The "TYROBP Causal Network" term in WP contains 61 genes, of which 27 are shared with the query.
+
+==== Did limiting the size of the returned genesets to be within 5 to 200 genes in size change the results? ====
+
+It changed for the first two data sources. Now the top result in GO:BP is "response to interferon gamma" with 196 genes of which 48 are shared; the top result in REAC is "Immunoregulatory interactions between a lymphoid and a non-lymphoid cell", with 181 genes of which 47 are shared. The top result in WP is still the same.
+
+==== Which of the 4 ovarian cancer expression subtypes do you think this list represents? ====
+
+The four subtypes are mesenchymal, proliferative, differentiated, and immunoreactive <ref>Cancer Genome Atlas Research Network Integrated genomic analyses of ovarian carcinoma. Nature. 2011;474:609–615.</ref>. The mesenchymal subtype expresses genes associated with connective tissue, and HOX proteins; the proliferative subtype expresses high levels of proliferation markers; the differentiated subtype expresses typical ovarian tissue markers and glycoproteins; and the immunoreactive subtype expresses T-cell chemokines and receptors. 
+
+By its association with the immune response, this list appears to represent the immunoreactive subtype.
+
+==== Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler? ====
+
+TFEC is not found in any of the pathways when the term size restriction is set. If this restriction is reset, it appears in association with "response to stimulus" and "response to stress" in the top 100 GO:BP results, and is not found in the top hits of any of the other data sources. This gene is Transcription Factor EC, a transcription factor that forms heterodimers with the similar protein TFE3 <ref>Zhao GQ, Zhao Q, Zhou X, et al. (1993). "TFEC, a basic helix-loop-helix protein, forms heterodimers with TFE3 and inhibits TFE3-dependent transcription activation". Mol. Cell. Biol. 13 (8): 4505–12.</ref> to repress its activating activity. TFE3 is associated with miscellaneous gene regulating activities, for example being implicated in osteoclast development <ref>Steingrimsson E, Tessarollo L, Pathak B, Hou L, Arnheiter H, Copeland NG, Jenkins NA (Apr 2002). "Mitf and Tfe3, two members of the Mitf-Tfe family of bHLH-Zip transcription factors, have important but functionally redundant roles in osteoclast development". Proc. Natl. Acad. Sci. U.S.A. 99 (7): 4477–82.</ref>. It appears unrelated to the central characteristic of our list.
+
+== Conclusion and outlook ==
+
+This was a rather rudimentary analysis, though still informative. I am not sure precisely what we're comparing here, to be honest; I'll have to read the slides again to refresh my memory on this.
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
