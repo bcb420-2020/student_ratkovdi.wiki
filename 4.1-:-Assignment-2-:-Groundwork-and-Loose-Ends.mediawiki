@@ -1,0 +1,29 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 120 minutes, Time taken: 120 minutes<br>
+Date Started: 2020-03-03<br>
+Date Completed: 2020-03-03
+</div>
+
+
+; Objective : 
+Write intro; address concerns with Assignment 1 submission; prepare for enrichment analysis.
+
+== Progress ==
+
+Intro written with reference to GEO accessions and experimental concept (recall the source citation<ref>Frey, T. R., Brathwaite, J., Li, X., Burgula, S., Akinyemi, I. A., Agarwal, S., … Bhaduri-McIntosh, S. (2020). Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus. Journal of Virology. https://doi.org/10.1128/JVI.01966-19</ref>). Data processing done in A1 summarized.
+
+MDS plots were created. A discrepancy was noted between the HUGO-mapped genes, and genes without successful HUGO mappings. The latter set showed a strong clustering of replicate 2 of the 24h and 48h points of the experimental treatment, ; this clustering was much stronger than the clustering within time points. This raised the question of whether the data sets had been incorrectly constructed. The construction was done on the basis of sample names pulled from the series GEO accession, and so sample names were pulled from series and sample accessions and compared; they were found to be identical, showing that no labeling discrepancy was introduced during A1.
+
+== Conclusion and outlook ==
+
+Important to keep in mind for later, sample differences induced by artifacts may come into play during enrichment analysis - and to identify how the genes without HUGO mappings are different.
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
