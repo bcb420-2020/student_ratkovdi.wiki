@@ -17,9 +17,9 @@ Thresholded genes were sorted into upregulated and downregulated categories. Ini
 
 (Q1/Q2) The g:profiler online tool was used to run GSEAs for the produced thresholded gene lists. Separate queries were ran for the whole set of DE genes, for the overexpressed genes, and for the underexpressed genes. This tool was selected because of familiarity, and because functional annotation of our identified gene groups was lacking - the resulting information would be useful.  Data was thresholded by Benjamini-Hochberg FDR and GO biological process, Reactome, and WikiPathways were used as data sources.
 
-(Q3/Q4) As a result of the above query, . The top results for 
+(Q3/Q4) The results of the above queries were screencapped and inserted into the Rmarkdown notebook. The top results for each query were very different: the total DE data was dominated by the more numerous upregulation data, though the downregulated gene list produced stronger associations with the returned terms.
 
-
+The upregulated gene set fell under the actin remodeling and cell adhesion terms; the downregulated gene set fell under the RNA metabolism term most strongly.
 
 == Conclusion and outlook ==
 
