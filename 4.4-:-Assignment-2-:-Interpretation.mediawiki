@@ -1,0 +1,30 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 30 minutes, Time taken: 30 minutes<br>
+Date Started: 2020-03-04<br>
+Date Completed: 2020-03-04
+</div>
+
+; Objective : 
+Compare the results of our study to the paper that inspired them, and to the literature.
+
+== Progress ==
+
+The upregulation of actin remodeling pathways has been previously noted in the later stages of EBV infection, along with cytoskeletal binding proteins <ref>Price AM, Tourigny JP, Forte E, Salinas RE, Dave SS, Luftig MA. 2012. Analysis of Epstein-Barr Virus-Regulated Host Gene Expression Changes through Primary B-Cell Outgrowth Reveals Delayed Kinetics of Latent Membrane Protein 1-Mediated NF- B Activation. J Virol. doi:10.1128/jvi.01069-12.</ref> - presumably including the transport proteins involved in neuronal signaling down the length of axons. The same is true for the downregulated pathways. We identified RNA synthesis, export, and metabolism as downregulated areas; previous research has demonstrated that these activities are downregulated, with EBV proteins taking over crucial roles in transcription and RNA processing for viral RNAs <ref>Park R, Miller G. 2018. Epstein-Barr Virus-Induced Nodules on Viral Replication Compartments Contain RNA Processing Proteins and a Viral Long Noncoding RNA. J Virol. doi:10.1128/jvi.01254-18.</ref>. 
+
+Our findings aren't precisely the same as the accession source paper <ref>Frey TR, Brathwaite J, Li X, Burgula S, Akinyemi IA, Agarwal S, Burton EM, Ljungman M, McIntosh MT, Bhaduri-McIntosh S. 2020. Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus. J Virol. doi:10.1128/jvi.01966-19.</ref>, which aimed mostly to identify associations at the three-hour time point, before viral transcription started. It sought to identify factors that were upstream of viral transcription. However, some of our findings are corroborated, especially regarding the GSEA they performed. They identified that upregulated genes were involved in amoebiasis, cell-cell adhesion, and olfactory transduction (a type of neural signaling); and that downregulated genes were involved in RNA transport and metabolism, and ribosome biogenesis (the third result for our thresholded downregulation GSEA). 
+
+One interesting contrast with the source paper is that they noted three times more genes that were downregulated - our data had the opposite imbalance, with three times more upregulated genes after we manually adjusted our log fold-differences due to a supposed incorrect modelling. And yet, the aforementioned similarities with the literature. How this fact ties in with our similar results in other ways (and our general agreement with the literature) may be due to the lack of a HUGO mapping step on their part - again raising questions as to what the difference was between the genes which could be mapped to HUGO and those which couldn't.
+
+== Conclusion and outlook ==
+
+This expression pattern isn't unusual for virus-infected cells. Trafficking and actin remodeling is boosted to accommodate the needs of the virus, while cellular RNA synthesis is downregulated to allow the viral transcription program freedom in the subverted cell, preventing host response factors from functioning at full capacity.
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
