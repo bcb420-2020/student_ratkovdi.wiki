@@ -1,0 +1,35 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 20 minutes, Time taken: -- minutes<br>
+Date Started: 2020-03-10<br>
+Date Completed: 2020-03-10
+</div>
+
+
+; Objective : 
+Practice using GSEA.
+
+== Progress ==
+
+The specific geneset list used was found at "/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt". "gene set" was used as the permutation seed. The dataset was not remapped. Other parameters were set as defined on the assignment page. Otherwise, the default GSEA parameters were used.
+
+1: The size restrictions were set on the basis that smaller gene sets correspond to more specific functions and pathways. The seed should be set to a specific value, or otherwise the results of the GSEA may be divergent.
+
+2.i: In the mesenchymal results (positive scores) the top returned gene set was "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION", presumably dealing with the phenotype of cells maturing into the epithelium from a mesenchymal developmentary stage. This gene set has a pvalue of 0, an ES of 0.86477077, an NES of 2.617863, and an FDR of 0. In the immunoreactive results (negative scores), the top returned gene set was "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE", with an NES of -2.97, closely followed by the corresponding gene set for the interferon gamma response with an NES of -2.95. The IFNa gene set had a pvalue of 0, an ES of -0.86, and an FDR of 0. In both cases the results are expected, given the pathways they represent; they are also strongly statistically associated to their respective phenotype and are likely to be meaningful on that basis.
+
+2.ii: The epithelial-mesenchymal transition dataset has 110 genes in its leading edge, corresponding to 57% of the gene set, and the IFNa dataset has 68 genes in its leading edge, corresponding to 72% of the gene set.
+
+2.iii: The top gene associated with the epithelial-mesenchymal transition dataset is FBN1, i.e. fibrillin 1, an extracellular matrix binding protein. The top gene associated with the IFNa dataset is PSMB9, an immunoproteasome subunit precursor involved in intracellular peptide presentation on cell surfaces via MHCI, and highly expressed in immune cells.
+
+== Conclusion and outlook ==
+
+These datasets strongly match the phenotypes of the associated cancer expression data, which is not surprising in the least especially considering the cancer lines were grouped into these categories on the basis of expression data. Running a GSEA using the Java application turned out to be easy and useful; the GSEA User Manual was helpful in this regard.
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
