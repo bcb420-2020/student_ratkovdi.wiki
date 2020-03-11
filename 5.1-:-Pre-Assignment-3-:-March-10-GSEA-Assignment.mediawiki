@@ -3,7 +3,7 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 20 minutes, Time taken: -- minutes<br>
+Time estimated: 20 minutes, Time taken: 50 minutes<br>
 Date Started: 2020-03-10<br>
 Date Completed: 2020-03-10
 </div>
@@ -22,7 +22,7 @@ The specific geneset list used was found at "/EM_Genesets/February_01_2020/Human
 
 2.ii: The epithelial-mesenchymal transition dataset has 110 genes in its leading edge, corresponding to 57% of the gene set, and the IFNa dataset has 68 genes in its leading edge, corresponding to 72% of the gene set.
 
-2.iii: The top gene associated with the epithelial-mesenchymal transition dataset is FBN1, i.e. fibrillin 1, an extracellular matrix binding protein. The top gene associated with the IFNa dataset is PSMB9, an immunoproteasome subunit precursor involved in intracellular peptide presentation on cell surfaces via MHCI, and highly expressed in immune cells.
+2.iii: The top gene associated with the epithelial-mesenchymal transition dataset is FBN1, i.e. fibrillin 1, an extracellular matrix binding protein expressed in connective tissue <ref>Handford PA. 2000. Fibrillin-1, a calcium binding protein of extracellular matrix. In: Biochimica et Biophysica Acta - Molecular Cell Research.</ref>. The top gene associated with the IFNa dataset is PSMB9, an immunoproteasome subunit precursor involved in intracellular peptide presentation on cell surfaces via MHCI, and highly expressed in immune cells <ref>Park JE, Ao L, Miller Z, Kim K, Wu Y, Jang ER, Lee EY, Kim KB, Lee W. 2013. PSMB9 Codon 60 Polymorphisms Have No Impact on the Activity of the Immunoproteasome Catalytic Subunit B1i Expressed in Multiple Types of Solid Cancer. PLoS One. doi:10.1371/journal.pone.0073732.</ref>.
 
 == Conclusion and outlook ==
 
