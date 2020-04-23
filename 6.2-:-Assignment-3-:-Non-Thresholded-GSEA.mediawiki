@@ -1,0 +1,27 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+<div>
+Time estimated: 60 minutes, Time taken: -- minutes<br>
+Date Started: 2020-04-23<br>
+Date Completed: 2020-04-23
+</div>
+
+
+; Objective : 
+To perform a non-thresholded GSEA on the ranked gene set produced in A2, and to compare to the thresholded GSEA results.
+
+== Progress ==
+
+== Conclusion and outlook ==
+
+== Notes and References ==
+
+<references/>
+
+{{Vspace}}
+
+----
+
+This template was adapted from the MediaWiki source code found at https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template.
