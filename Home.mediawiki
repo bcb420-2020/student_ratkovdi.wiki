@@ -14,11 +14,11 @@ __TOC__
 * '''Course Repo''': [[ Dimitrije's Course repo| https://github.com/bcb420-2020/student_ratkovdi]]
 * '''E-mail''': dimitrije.ratkov@mail.utoronto.ca
 
-== Journal Entries ==
-* [[Journal Entry Template | https://github.com/bcb420-2020/student_ratkovdi/wiki/Template]]
-
+'''Welcome! Please navigate using the page listing to the right.'''
 
 == Insights ==
-* None, yet!
 
-Welcome! Please navigate using the page listing to the right.
+I figured the insights section was for deeper revelations about the material or the topic of bioinformatics. In all honesty, I didn't have any revelations of this nature. The subject of this course is a broad discipline or skillset which is applied to analyze biological data. The analyses are built on methods I'd encountered elsewhere in the life sciences context, or else they are based on statistical principles which I have also encountered in STA247. So, no unexpected or transformative meta-knowledge on the subject came my way.
+
+I only gained one real insight in this course. I learned to appreciate the sheer variety and spotty reliability of bioinformatics resources out there, which are created to serve somebody's graduate or doctoral thesis, and then abandoned shortly thereafter, even if they're genuinely useful in a novel application. I was intellectually aware that this probably happened, but I realized the full scale of it as part of this course. Of course, having done some computational protein modeling and simulation previously, I knew that unpolished tools or abandonware can still be reliable.
+
