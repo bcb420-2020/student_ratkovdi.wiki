@@ -3,7 +3,7 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 60 minutes, Time taken: 120 minutes<br>
+Time estimated: 60 minutes, Time taken: 140 minutes<br>
 Date Started: 2020-04-23<br>
 Date Completed: 2020-04-23
 </div>
@@ -14,9 +14,18 @@ To perform a non-thresholded GSEA on the ranked gene set produced in A2, and to 
 
 == Progress ==
 
-A non-thresholded ranked list was produced, for all genes with HUGO symbols. The list was used to perform a non-thresholded GSEA using the standalone Java client, with the April 1st 2020 GO BP / all pathways / no IEA, Reactome, and WikiPathways gene sets from the Bader lab. Specifics are described in the R notebook. Results initially appear to recapitulate the thresholded pathway analysis.
+A non-thresholded ranked list was produced, for all genes with HUGO symbols. The list was used to perform a non-thresholded GSEA using the standalone Java client, with the April 1st 2020 GO BP / all pathways / no IEA, Reactome, and WikiPathways gene sets from the Bader lab. Specifics are described in the R notebook. Results initially appear to recapitulate the thresholded pathway analysis. Differences observed were not due to different size limits allowing larger sets to be included: smaller size limits were used for the non-thresholded analysis (200 vs. 1000), and so these are truly new associations.
+
+Unlike in the thesholded analysis, taxis gene sets were upregulated for GO BP. The same goes for the cell cycle geneset, which can be found signficantly downregulated according to this analysis only.
+
+In the Reactome data, for our thresholded analysis, we noticed a common thread of actin-related pathways being upregulated. Here, the focus was much greater on neuronal functions specifically. In addition to this, various other metabolic pathways and ECM interaction was upregulated;  are also represented in the expanded data. The downregulated data was mostly similar.
+
+The WikiPathways analysis gave fewer significant gene sets. Cardiac functionalities are upregulated, and a nonfatty liver disease geneset is strongly associated. The apparent significance of the former could be an artifact due to the smaller number of total genesets which were significant for WikiPathways, but the latter is an interesting new association.
+
 
 == Conclusion and outlook ==
+
+Because a non-thresholded GSEA can evaluate more genes, besides the ones which are significantly up- or down-regulated, differences in the top ranked gene sets were expected. This will be addressed further in our analysis.
 
 == Notes and References ==
 
@@ -25,5 +34,3 @@ A non-thresholded ranked list was produced, for all genes with HUGO symbols. The
 {{Vspace}}
 
 ----
-
-This template was adapted from the MediaWiki source code found at https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template.
