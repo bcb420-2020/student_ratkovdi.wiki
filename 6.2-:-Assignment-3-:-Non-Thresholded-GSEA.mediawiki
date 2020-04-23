@@ -3,7 +3,7 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 60 minutes, Time taken: -- minutes<br>
+Time estimated: 60 minutes, Time taken: 120 minutes<br>
 Date Started: 2020-04-23<br>
 Date Completed: 2020-04-23
 </div>
@@ -13,6 +13,8 @@ Date Completed: 2020-04-23
 To perform a non-thresholded GSEA on the ranked gene set produced in A2, and to compare to the thresholded GSEA results.
 
 == Progress ==
+
+A non-thresholded ranked list was produced, for all genes with HUGO symbols. The list was used to perform a non-thresholded GSEA using the standalone Java client, with the April 1st 2020 GO BP / all pathways / no IEA, Reactome, and WikiPathways gene sets from the Bader lab. Specifics are described in the R notebook. Results initially appear to recapitulate the thresholded pathway analysis.
 
 == Conclusion and outlook ==
 
