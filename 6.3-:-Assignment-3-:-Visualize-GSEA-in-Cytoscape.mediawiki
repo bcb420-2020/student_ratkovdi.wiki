@@ -3,9 +3,9 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 120 minutes, Time taken: -- minutes<br>
-Date Started: 2020-04-23<br>
-Date Completed: 2020-
+Time estimated: 120 minutes, Time taken: 120 minutes<br>
+Date Started: 2020-04-24<br> 
+Date Completed: 2020-04-24
 </div>
 
 
@@ -13,6 +13,12 @@ Date Completed: 2020-
 Create an annotated enrichment map of the GSEA using Cytoscape.
 
 == Progress ==
+
+Cytoscape 3.8.0 was downloaded and installed; the EnrichmentMap Pipeline Collection v1.1.0 was installed also. To capture as many results as possible, all the datasets were used for the mapping analysis. It was found that filtering by an FDR of 0.25 during enrichment map assembly - corresponding to the default considered by the GSEA summary - resulted in an enrichment map with fewer isolated genesets connected to opposite-enrichment partners.
+
+In addition to the FDR filtering, a mid-sparse connectivity was set. Other parameters were left to their default values. The initial map was saved, and may be found in the R Notebook.
+
+Next, auto-annotation was performed. The parameters used to do this are listed below, and additionally the "layout network to prevent cluster overlap" box was ticked; the number of annotated clusters was set to 40. After the annotation was performed, the clusters and labels were moved around for improved legivility and spacing. Then, a publication-quality figure was exported.
 
 == Conclusion and outlook ==
 
