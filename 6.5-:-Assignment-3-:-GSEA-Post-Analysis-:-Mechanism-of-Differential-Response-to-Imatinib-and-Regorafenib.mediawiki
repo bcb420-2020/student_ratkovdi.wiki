@@ -3,18 +3,32 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 60 minutes, Time taken: -- minutes<br>
+Time estimated: 60 minutes, Time taken: 60 minutes<br>
 Date Started: 2020-04-24<br>
 Date Completed: 2020-04-24
 </div>
 
 
 ; Objective : 
-To compare two chemotherapy agents, which have been found to affect EBV-infected cells differently, despite a similar mode of effect.
+To identify the potential mechanisms behind two drugs found to inhibit EBV-associated tumor formation or survival.
 
 == Progress ==
 
+The April 01 2020 set of drug targets was taken from the Bader lab site, and used to perform a signature analysis. A Mann-Whitney one-sided test was used to determine which drugs overlapped with the gene sets upregulated in the infected phenotype.
+
+Two medicines appeared in the list of significantly-overlapping drugs, which have been reported to interact with EBV progression in the past. Dehydroepiandrosterone (DHEA) gave a Mann-Whitney P-score of 0.0346, interacting with 11 genes across all genesets. Melatonin gave a Mann-Whitney P-score of 0.0445, interacting with 10 genes across all genesets.
+
+DHEA is an endogenous hormone which is an intermediate for sex hormone production, but which also binds various receptors throughout the body, and has various functions as a result, including in the immunity. It showed strong associations with calcium homeostasis gene sets. During the AIDS epidemic, DHEA gained attention because of reports that it was protective against oncogenic EBV transformation <ref>Henderson E, Schwartz A, Pashko L, Abou-gharbia M, Swern D. 1981. Dehydroepiandrosterone and 16α-bromo-epiandrosterone: Inhibitors of epstein-barr virus-induced transformation of human lymphocytes. Carcinogenesis. doi:10.1093/carcin/2.7.683.</ref>. After the effect was found to be limited to EBV and not useful outside this context, no further research was done. 
+
+The transformation of cells by EBV is dependent on a calcium influx, which acts as a survival signal to the infected B cell <ref>Dellis O, Arbabian A, Papp B, Rowe M, Joab I, Chomienne C. 2011. Epstein-Barr virus latent membrane protein 1 increases calcium influx through store-operated channels in B lymphoid cells. J Biol Chem. doi:10.1074/jbc.M111.222257.</ref>, allowing it to develop into a cancer cell. If this pathway is blocked by DHEA, transformation of cells by EBV would be inhibited, and that may explain the protective effect.
+
+Melatonin is a hormone that chiefly regulates neurological activity. Given that neurological phenotypes are strongly upregulated in our infected cells, we may expect that the association arose as a result of numerous interactions with neurologically-involved genesets. Instead, it showed strong associations with transcription templated polymerase gene sets, and weak associations with a number of others. 
+
+Melatonin caused a stir in the early 2010s when it was found to be cytotoxic to EBV-associated lymphomas <ref>Paternoster L, Radogna F, Accorsi A, Cristina Albertini M, Gualandi G, Ghibelli L. 2009. Melatonin as a modulator of apoptosis in B-lymphoma cells. In: Annals of the New York Academy of Sciences.</ref>. An association with the transcription templated polymerase cluster suggested that melatonin globally regulates transcription in some way; so it may be the case that melatonin acts to activate pathways which have been shut down by EBV, and which are toxic to the tumor cells once unblocked, potentially by allowing apoptosis to proceed. 
+
 == Conclusion and outlook ==
+
+Given the fact that common antivirals like ribavirin work to control EBV infection, this analysis is not very useful; but this is interesting nonetheless. If this was not the case, it is probable that DHEA wouldn't be suitable as a treatment against EBV given its broad range of roles in the body. However, melatonin is well-tolerated when supplemented; and so this could be an over-the-counter prophylactic for conditions like mononucleosis, or a boost to cancer therapies.
 
 == Notes and References ==
 
