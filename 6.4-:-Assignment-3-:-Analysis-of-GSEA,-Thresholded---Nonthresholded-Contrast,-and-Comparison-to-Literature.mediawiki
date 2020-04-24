@@ -4,7 +4,7 @@ __TOC__
 
 
 <div>
-Time estimated: 40 minutes, Time taken: -- minutes<br>
+Time estimated: 40 minutes, Time taken: 80 minutes<br>
 Date Started: 2020-04-24<br>
 Date Completed: 2020-04-24
 </div>
@@ -15,7 +15,33 @@ Analysis of our results; consideration of the differences between different anal
 
 == Progress ==
 
+All details are in the notebook; this is a summary of what has been done there.
+
+* Recapped A2 results;
+
+* Compared non-thresholded GSEA to thresholded analysis;
+
+* Analyzed the enrichment map, to qualify the expression change;
+
+* Compared to the literature, which broadly supported our findings;
+
+* Compared to the source publication, comparing and contrasting our results.
+
+Specifically to answer the questions in the assignment outline:
+
+1. Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods?
+
+The results broadly support the conclusions therein; as discussed at length in the notebook, there is a strange anomaly in the numbers of upregulated vs. downregulated genes between the analyzed data and the publication, but the conclusions remain the same and the GSEA prioritizes the same groups. No concrete difference existed with the A2 thresholded method. This is potentially because the viral modulation is all-encompassing to the point that a non-thresholded analysis has no more subtle effects to unearth, i.e. all affected genesets are sufficiently affected to appear in the thresholded analysis; alternatively, the benefit of the genes included in the non-thresholded analysis was wiped out by the size limit we imposed. The former is more likely, since the GSEAs only had 10-15 fewer significant gene sets for the analysis done with the 15-200 size limit vs the 15-1000 size limit; and these were essentially just broader categories or superfamilies of the genesets that were significant in the 15-200 analysis (just like the thresholded pre- and post-size-limit results).
+
+2. Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
+
+Broadly, all our results are supported. The upregulation of actin remodeling pathways has been previously noted in the later stages of EBV infection, along with cytoskeletal binding proteins <ref>Price AM, Tourigny JP, Forte E, Salinas RE, Dave SS, Luftig MA. 2012. Analysis of Epstein-Barr Virus-Regulated Host Gene Expression Changes through Primary B-Cell Outgrowth Reveals Delayed Kinetics of Latent Membrane Protein 1-Mediated NF- B Activation. J Virol. doi:10.1128/jvi.01069-12.</ref> Adhesion molecules are upregulated on EBV-infected cells <ref>Nanbo A, Kachi K, Yoshiyama H, Ohba Y. 2016. Epstein–Barr virus exploits host endocytic machinery for cell-to-cell viral transmission rather than a virological synapse. J Gen Virol. doi:10.1099/jgv.0.000605.</ref>; neurotrophic factors, extracellular matrix interactors, and inflammatory cytokines were upregulated by EBV dUTPase, in dendritic cells infected by EBV <ref>Williams PhD M V., Cox B, Lafuse PhD WP, Ariza ME. 2019. Epstein-Barr Virus dUTPase Induces Neuroinflammatory Mediators: Implications for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome. Clin Ther. doi:10.1016/j.clinthera.2019.04.009.</ref>. Conversely, previous research demonstrated that RNA synthesis and metabolism was downregulated, with EBV proteins taking over crucial roles in transcription and RNA processing for viral RNAs <ref>Park R, Miller G. 2018. Epstein-Barr Virus-Induced Nodules on Viral Replication Compartments Contain RNA Processing Proteins and a Viral Long Noncoding RNA. J Virol. doi:10.1128/jvi.01254-18.</ref>. 
+
 == Conclusion and outlook ==
+
+In a viral infection where the effects on the cell are extremely wide-ranging and interconnected - especially one like EBV, caused by a large and complicated herpesvirus, with many nonstructural proteins modulating the cell's behaviour during reactivation - a non-thresholded analysis is probably superior, because it will capture more texture. At the same time, it is possible for the synergistic effect of all those combined stimuli to create a phenotype which is so extreme that there is no benefit to running a non-thresholded analysis. Given how lytic viral infection generally work - totally hijacking and destroying the homeostasis in the cell before it is ultimately killed - this is probably what happened in this case.
+
+It is not clear what exactly happened here, but it is clear there were no major differences between the thresholded and nonthresholded analyses. 
 
 == Notes and References ==
 
