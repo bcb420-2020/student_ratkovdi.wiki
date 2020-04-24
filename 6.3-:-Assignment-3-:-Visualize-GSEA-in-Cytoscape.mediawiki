@@ -3,7 +3,7 @@ __TOC__
 {{Vspace}}
 
 <div>
-Time estimated: 120 minutes, Time taken: 120 minutes<br>
+Time estimated: 120 minutes, Time taken: 240 minutes<br>
 Date Started: 2020-04-24<br> 
 Date Completed: 2020-04-24
 </div>
@@ -18,9 +18,15 @@ Cytoscape 3.8.0 was downloaded and installed; the EnrichmentMap Pipeline Collect
 
 In addition to the FDR filtering, a mid-sparse connectivity was set. Other parameters were left to their default values. The initial map was saved, and may be found in the R Notebook.
 
-Next, auto-annotation was performed. The parameters used to do this are listed below, and additionally the "layout network to prevent cluster overlap" box was ticked; the number of annotated clusters was set to 40. After the annotation was performed, the clusters and labels were moved around for improved legivility and spacing. Then, a publication-quality figure was exported.
+Next, auto-annotation was performed. The default parameters used to do this are described in the notebook. The annotated and labeled enrichment graph was saved in two halves. The main purpose of these figures was to give context to the initial mapping; for legibility, and for analysis, it was decided that the theme map would be relied on.
+
+To create a theme map, the auto-annotation was repeated, but this time the "layout network to prevent cluster overlap" box was ticked; the number of annotated clusters was set to 40. After the annotation was performed, the clusters and labels were moved around for improved legibility and spacing. Then, a publication-quality figure was exported.
 
 == Conclusion and outlook ==
+
+Using our theme map, we'll relate our overall results to our previous thresholded analysis, and to the literature. To conclude, we will perform an additional post-analysis.
+
+Cytoscape is one of the worst utilities I have ever encountered. Only here have I ran into the situation where I delete a bunch of elements to create a legible annotation, saved, then reloaded only to find every deleted element restored. Initially, I intended for the annotation to have far less overlap, and to be more useful for analysis by itself; I blame the software for the inability to do so.
 
 == Notes and References ==
 
